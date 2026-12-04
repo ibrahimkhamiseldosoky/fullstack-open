@@ -1,0 +1,8 @@
+node_modules
+.env
+.env.local
+*.log
+
+# production builds of the standalone frontends
+part1/*/dist
+part2/*/dist
