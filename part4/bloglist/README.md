@@ -29,6 +29,13 @@ characters; only the bcrypt hash of the password is stored. `title` and `url`
 are required for a blog, `likes` defaults to 0. The creator of a blog is taken
 from the token, not from the request body.
 
+## Test-only route
+
+When `NODE_ENV` is `test`, `POST /api/testing/reset` empties the database. It is
+mounted only in that mode and is used by the part 5 end-to-end tests. Start the
+backend for those with `npm run dev:test`, which reads `.env.test` (copy
+`.env.test.example`).
+
 ## Tests
 
 ```bash

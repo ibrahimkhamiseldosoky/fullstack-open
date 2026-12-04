@@ -1,6 +1,7 @@
 # Full Stack Open — exercise submissions
 
-Solutions to the exercises of [Full Stack Open](https://fullstackopen.com/en/).
+Solutions to the exercises of [Full Stack Open](https://fullstackopen.com/en/),
+parts 0–5 (the core course).
 
 ## Structure
 
@@ -17,10 +18,14 @@ part2/
 part3/
   phonebook/                   3.1–3.22 (Express + MongoDB backend, tests, ESLint)
 part4/
-  bloglist/                    4.1–4.23 (backend with users, token auth and tests)
+  bloglist/                    4.1–4.23 (backend: users, token auth, tests)
+part5/
+  bloglist-frontend/           5.1–5.31 (React frontend: routing, MUI, Vitest)
+  e2e-tests/                   5.17–5.23, 5.28 (Playwright)
 ```
 
-Exercises 0.1–0.3 are reading exercises and are not submitted.
+Exercises 0.1–0.3 are reading exercises and are not submitted. Parts 6–13 have
+moved to the new mooc.fi course pages and are not in this repository.
 
 ## Running an application
 
@@ -32,13 +37,16 @@ npm install
 npm run dev
 ```
 
-Applications that need a backend use [json-server](https://github.com/typicode/json-server)
-(part 2 phonebook) or MongoDB (part 3 phonebook, part 4 bloglist); see the
-README of each application for the environment variables and the commands.
+The part 5 frontend needs the part 4 backend (port 3003); the part 2 phonebook
+uses [json-server](https://github.com/typicode/json-server), the part 3 and 4
+backends use MongoDB. See the README of each application for its environment
+variables.
 
-Tests and lint for the backends:
+## Tests and lint
 
 ```bash
-cd part3/phonebook && npm test && npm run lint
-cd part4/bloglist && npm test && npm run lint
+cd part3/phonebook       && npm test && npm run lint
+cd part4/bloglist        && npm test && npm run lint
+cd part5/bloglist-frontend && npm test && npm run lint
+cd part5/e2e-tests       && npm test          # needs a running backend
 ```

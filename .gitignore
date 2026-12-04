@@ -6,3 +6,8 @@ node_modules
 # production builds of the standalone frontends
 part1/*/dist
 part2/*/dist
+part5/*/dist
+
+# Playwright output
+part5/e2e-tests/test-results
+part5/e2e-tests/playwright-report
